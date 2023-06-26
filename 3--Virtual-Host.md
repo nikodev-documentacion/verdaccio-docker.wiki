@@ -36,8 +36,10 @@ $ sudo nano  /etc/httpd/sites-enabled/default.conf
 
 	
         AllowEncodedSlashes NoDecode
-        ProxyPass /verdaccio http://10.1.0.49:4873 nocanon
-        ProxyPassReverse /verdaccio http://10.1.0.49:4873  	
+        ProxyPass /verdaccio http://staging.smandes.gov.ar
+ nocanon
+        ProxyPassReverse /verdaccio http://staging.smandes.gov.ar
+	
 
 </VirtualHost>
 
